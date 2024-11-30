@@ -25,7 +25,7 @@ Stardew Valley and RPGGO are perfect match to each!
 ## What's going to happen in future?
 Generative AI is revolutionizing the gaming industry, though the industry is still in the early stages of this journey. AI games will go far beyond text interactions as we expand to drive all kinds of assets. 
 
-RPGGO - Give Game a Thriving Soul
+**RPGGO - Give Game a Thriving Soul**
 
 
 Enjoy your fun! Hope my work bring happiness to you :)
