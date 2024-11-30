@@ -1,0 +1,1 @@
+- Step 1: [Install the Mod](https://github.com/codingtmd/stardewAIRPG/wiki/Step%E2%80%90by%E2%80%90Step-Guide-for-Installing-Stardew-Valley-Mods.)
