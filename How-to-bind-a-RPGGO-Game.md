@@ -1,3 +1,12 @@
+
+## pre-condition
+**🛎️Attention:** you need to install below mod first. Otherwise, you won't see the config menu.
+-  [Generic Mod Config Menu](https://www.nexusmods.com/stardewvalley/mods/5098)
+
+![Screenshot 2024-12-10 084015](https://github.com/user-attachments/assets/8ca7a2f4-6b0e-463c-8755-135bf732bd82)
+
+
+## Game Binding
 After you setup your mod, you can move to your next step - bind the game you like.
 
 1. Go to https://rpggo.ai,  to pick up a game/character you want to try in Stardew Valley.
